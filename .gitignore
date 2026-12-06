@@ -143,3 +143,6 @@ vite.config.ts.timestamp-*
 
 # bash
 bash.*
+
+# GCP service account keys
+service-credentials.json
